@@ -1,0 +1,3 @@
+/* Localized versions of Info.plist keys */
+"NSLocalNetworkUsageDescription" = "Amethyst 使用本地网络来查找并连接 AltServer 和局域网服务器。";
+"NSMicrophoneUsageDescription" = "Amethyst 使用麦克风来支持语音聊天模组。";

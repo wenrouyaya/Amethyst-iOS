@@ -169,8 +169,8 @@
 
 "preference.title.renderer.debug.auto" = "自动：gl4es 或 ANGLE";
 "preference.title.renderer.debug.gl4es" = "gl4es 1.1.4 - OpenGL版本2.1";
-"preference.title.renderer.debug.angle" = "ANGLE（仅支持1.17+）- exports OpenGL 版本 3.2";
-"preference.title.renderer.debug.zink" = "Zink（Mesa 21.0）- exports OpenGL 版本 4.1";
+"preference.title.renderer.debug.angle" = "ANGLE（仅支持 1.17+）- 提供 OpenGL 3.2";
+"preference.title.renderer.debug.zink" = "Zink（Mesa 21.0）- 提供 OpenGL 4.1";
 
 "preference.detail.renderer" = "更改使用的 OpenGL 渲染器";
 
@@ -257,8 +257,8 @@
 "controller_configurator.xbox.title.dpad_down" = "下";
 "controller_configurator.xbox.title.dpad_left" = "左";
 "controller_configurator.xbox.title.dpad_right" = "右";
-"controller_configurator.xbox.title.thumb_left" = "左手套装";
-"controller_configurator.xbox.title.thumb_right" = "右拇指单击";
+"controller_configurator.xbox.title.thumb_left" = "左摇杆按下";
+"controller_configurator.xbox.title.thumb_right" = "右摇杆按下";
 
 "controller_configurator.playstation.title.bumper_left" = "L1";
 "controller_configurator.playstation.title.bumper_right" = "R1";
@@ -274,8 +274,8 @@
 "controller_configurator.playstation.title.dpad_down" = "下";
 "controller_configurator.playstation.title.dpad_left" = "左";
 "controller_configurator.playstation.title.dpad_right" = "右";
-"controller_configurator.playstation.title.thumb_left" = "L3";
-"controller_configurator.playstation.title.thumb_right" = "R3";
+"controller_configurator.playstation.title.thumb_left" = "L3（左摇杆按下）";
+"controller_configurator.playstation.title.thumb_right" = "R3（右摇杆按下）";
 
 "controller_configurator.section.config_files" = "当前配置文件";
 "controller_configurator.section.game_mappings" = "游戏映射";
@@ -284,3 +284,75 @@
 "controller_configurator.section.footer.menu_mappings" = "当鼠标未被锁定时，如在标题屏幕或暂停菜单中时绑定。";
 "controller_configurator.section.controller_style" = "手柄类型";
 "controller_configurator.section.footer.controller_style" = "在此配置器中显示不同的手柄按钮名称。";
+
+// 补充汉化
+"Details" = "详情";
+"Unstable" = "不稳定";
+"Always" = "始终";
+"In game" = "游戏中";
+"In menu" = "菜单中";
+"custom_controls.button_edit.forward_lock" = "前进锁定";
+"custom_controls.button_edit.visibility" = "显示时机";
+"custom_controls.control_menu.add_joystick" = "添加摇杆";
+"java.error.missing_main_class" = "%@ 缺少主类（Main-Class）属性。如果这是一个模组，请把它放进当前实例的「mods」文件夹。";
+"java.error.missing_runtime" = "%@ 需要 Java %d 或更高版本才能运行。请先安装，并在「管理运行时」里指定它。";
+"launcher.menu.execute_jar" = "运行 .jar";
+"launcher.wait_jit_trollstore.message" = "如果一直停在这个提示，请在 TrollStore 里开启 URL Scheme。";
+"login.jit.fail.description_unsupported" = "检测到不受支持的安装方式，请用支持的方式重新安装。";
+"login.warn.title.ios19_jitdead" = "Amethyst 不支持 iOS 26 及更高版本。";
+"login.warn.message.ios19_jitdead" = "由于 iOS 的改动导致无法开启 JIT，Amethyst 目前无法正常运行，还需要大量研究才能找到新的办法。\n\n点击「好」将关闭应用。";
+"Profiles" = "配置文件";
+"preference.title.renderer.release.mg" = "MobileGlues";
+"preference.title.renderer.debug.mg" = "MobileGlues（仅支持 1.17+）- 提供 OpenGL 4.0，实验性";
+"preference.title.performance_hud" = "显示性能浮窗";
+"preference.detail.performance_hud" = "可用时显示性能监控浮层。";
+"preference.title.allow_microphone" = "允许麦克风输入";
+"preference.detail.allow_microphone" = "只在使用语音聊天模组时开启。开启后会忽略静音开关设置，其他应用的音质也会受影响。";
+"preference.title.recording_hide" = "截屏和录屏时隐藏按键";
+"preference.detail.recording_hide" = "按键在屏幕上照常显示，但截图和录屏里不会出现。";
+"preference.title.disable_haptics" = "关闭屏幕按键震动";
+"preference.title.manage_runtime" = "管理运行时";
+"preference.title.confirm.delete_runtime" = "将删除 %@";
+"preference.manage_runtime.header.default" = "首选 Java 版本";
+"preference.manage_runtime.default.1165" = "1.16.5 及更早版本";
+"preference.manage_runtime.default.117" = "1.17 及更新版本";
+"preference.manage_runtime.footer.default" = "Minecraft 1.16.5 及更早版本可以用更新的 Java 运行，但不保证模组兼容。外部运行时可以放进「java_runtimes」文件夹。修改「运行 .jar」所用的 Java 版本，只在安装器不要求更新版本时生效。";
+"preference.manage_runtime.footer.java8" = "这是 Minecraft 1.16.5 及更早版本的默认版本。";
+"preference.manage_runtime.footer.java17" = "这是 Minecraft 1.17 及更新版本的默认版本。";
+"preference.manage_runtime.header.invalid" = "无效的运行时";
+"preference.title.env_variables" = "环境变量";
+"preference.detail.env_variables" = "启动 Minecraft 时设置自定义环境变量。请谨慎修改，改错可能导致游戏崩溃。";
+"preference.placeholder.env_variables" = "填写变量…";
+"preference.title.debug_always_attached_jit" = "保持连接 StikDebug";
+"preference.detail.debug_always_attached_jit" = "如果模组需要在运行时加载 .dylib，请开启。开启后游戏过程中不要关闭 StikDebug 的画中画。";
+"preference.profile.title.name" = "名称";
+"preference.profile.title.loader_type" = "加载器类型";
+"preference.profile.title.loader_vendor" = "加载器来源";
+"preference.profile.title.loader_version" = "加载器版本";
+"preference.profile.title.version" = "版本";
+"preference.profile.title.version_type" = "版本类型";
+"preference.profile.title.default_touch_control" = "触屏按键";
+"preference.profile.title.default_gamepad_control" = "手柄按键";
+"profile.error.name_exists" = "已有同名配置文件，请换一个名称。";
+"profile.section.instance" = "游戏实例设置";
+"profile.section.profiles" = "此实例中的配置文件";
+"profile.title.create" = "新建配置文件";
+"profile.title.separate_preference" = "独立设置";
+"profile.detail.separate_preference" = "开启后，在设置里做的修改只对这个配置文件生效。「重置」会恢复为全局设置，而不是默认设置。";
+"profile.title.install_fabric_quilt" = "安装 Fabric/Quilt";
+"Unable to open Safari" = "无法打开 Safari";
+"Specify version..." = "指定版本…";
+"New Profile" = "新配置文件";
+"Search versions" = "搜索版本";
+"Loading..." = "加载中…";
+"Download Cancelled" = "下载已取消";
+"The download has been cancelled." = "下载已取消。";
+"Download Complete" = "下载完成";
+"%@ installer will now run. After installation completes, you will need to restart the app." = "即将运行 %@ 安装器。安装完成后需要重启应用。";
+"Error Loading Versions" = "加载版本列表出错";
+"Minecraft can't be legally installed when logged in with a local account. Please switch to an online account to continue." = "使用本地账户登录时无法合法安装 Minecraft，请切换到正版账户后继续。";
+"Amethyst was launched with a legacy script. We have updated the script to Universal, please restart LiveContainer to continue." = "Amethyst 是用旧版脚本启动的，已自动更新为通用（Universal）脚本，请重启 LiveContainer 后继续。";
+"Insufficient contiguous virtual memory space. Lower memory allocation and try again." = "连续虚拟内存空间不足，请调低内存分配后重试。";
+"Insufficient contiguous virtual memory space. Increased Memory Limit entitlement is missing, please add it via GetMoreRam app." = "连续虚拟内存空间不足。缺少「提高内存上限」权限，请用 GetMoreRam 应用添加。";
+"Edit profile" = "编辑配置文件";
+"Sign in" = "登录";

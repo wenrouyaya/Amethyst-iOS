@@ -50,7 +50,7 @@
     // Obtain all the lists
     self.oldName = self.getPreference(nil, @"name");
     if ([self.oldName length] == 0) {
-        self.setPreference(nil, @"name", @"New Profile");
+        self.setPreference(nil, @"name", localize(@"New Profile", nil));
     }
     NSArray *rendererKeys = getRendererKeys(YES);
     NSArray *rendererList = getRendererNames(YES);

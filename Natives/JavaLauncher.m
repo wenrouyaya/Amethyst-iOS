@@ -121,7 +121,7 @@ int launchJVM(NSString *username, id launchTarget, int width, int height, int mi
                 // if this is inside LiveContainer, we assign script ourselves and prompt user to restart Amethyst
                 lcAppInfo[@"jitLaunchScriptJs"] = [[NSData dataWithContentsOfFile:inBundleScriptPath] base64EncodedStringWithOptions:0];
                 if([lcAppInfo writeToFile:lcAppInfoPath atomically:YES]) {
-                    showDialog(localize(@"Error", nil), @"Amethyst was launched with a legacy script. We have updated the script to Universal, please restart LiveContainer to continue.");
+                    showDialog(localize(@"Error", nil), localize(@"Amethyst was launched with a legacy script. We have updated the script to Universal, please restart LiveContainer to continue.", nil));
                     [PLLogOutputView handleExitCode:1];
                     return 1;
                 }
@@ -218,9 +218,9 @@ int launchJVM(NSString *username, id launchTarget, int width, int height, int mi
     if (!validateVirtualMemorySpace(allocmem)) {
         UIKit_returnToSplitView();
         if (getEntitlementValue(@"com.apple.developer.kernel.increased-memory-limit")) {
-            showDialog(localize(@"Error", nil), @"Insufficient contiguous virtual memory space. Lower memory allocation and try again.");
+            showDialog(localize(@"Error", nil), localize(@"Insufficient contiguous virtual memory space. Lower memory allocation and try again.", nil));
         } else {
-            showDialog(localize(@"Error", nil), @"Insufficient contiguous virtual memory space. Increased Memory Limit entitlement is missing, please add it via GetMoreRam app.");
+            showDialog(localize(@"Error", nil), localize(@"Insufficient contiguous virtual memory space. Increased Memory Limit entitlement is missing, please add it via GetMoreRam app.", nil));
         }
         return 1;
     }
