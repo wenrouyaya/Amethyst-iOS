@@ -29,7 +29,6 @@ jobs:
       - name: Build
         run: |
           export PATH="$(brew --prefix)/bin:$(brew --prefix)/opt/make/libexec/gnubin:$PATH"
-          export RUNNER=1
           gmake -j$(sysctl -n hw.ncpu) package PLATFORM=2 BOOTJDK="$JAVA_HOME/bin"
           ls -la artifacts
 
