@@ -13,7 +13,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -e
           gh run download 52421941336 -R ${{ github.repository }} -n Amethyst-zh-ipa -D out
           ls -la out
           mv out/*.ipa out/Amethyst-iOS-zh-467f8ec.ipa
           gh release upload zh-467f8ec out/Amethyst-iOS-zh-467f8ec.ipa -R ${{ github.repository }} --clobber
+          cd out && mkdir x && cd x && unzip -q ../Amethyst-iOS-zh-467f8ec.ipa
+          zip -qry ../Amethyst-iOS-zh-467f8ec-slim.ipa Payload -x 'Payload/AngelAuraAmethyst.app/java_runtimes/*'
+          cd .. && ls -l Amethyst-iOS-zh-467f8ec-slim.ipa
+          gh release upload zh-467f8ec Amethyst-iOS-zh-467f8ec-slim.ipa -R ${{ github.repository }} --clobber
